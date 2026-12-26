@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShopNest | Online Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <strong class="logo">ShopNest</strong>
+  <input id="search" type="search" placeholder="Search products" aria-label="Search products">
+  <button id="open-cart">Cart <span id="count">0</span></button>
+</header>
+<main>
+  <nav id="filters">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="electronics">Electronics</button>
+    <button data-filter="jewelery">Jewelry</button>
+    <button data-filter="clothing">Clothing</button>
+  </nav>
+  <p id="message" role="status">Loading products…</p>
+  <button id="retry" hidden>Try again</button>
+  <div id="grid"></div>
+</main>
+
+<div id="overlay" hidden></div>
+<aside id="drawer" aria-label="Shopping cart" inert>
+  <div class="row"><h2>Your cart</h2><button id="close-cart">Close</button></div>
+  <ul id="items"></ul>
+  <div id="totals"></div>
+  <button id="checkout" class="primary">Checkout</button>
+</aside>
+
+<dialog id="modal">
+  <form id="order">
+    <h2>Checkout</h2>
+    <p>This is a demo. No payment is taken.</p>
+    <input id="name" placeholder="Full name" aria-label="Full name" required>
+    <input type="email" placeholder="Email" aria-label="Email" required>
+    <input placeholder="Delivery address" aria-label="Delivery address" required>
+    <p id="due"></p>
+    <button class="primary">Place order</button>
+    <button type="button" id="cancel">Cancel</button>
+  </form>
+  <div id="confirm" hidden>
+    <h2>Order confirmed</h2>
+    <p id="confirm-text"></p>
+    <button id="done" class="primary">Continue shopping</button>
+  </div>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>

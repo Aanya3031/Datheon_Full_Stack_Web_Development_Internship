@@ -1,0 +1,35 @@
+:root{--bg:#E8F1FA;--card:#fff;--text:#0D1B2A;--accent:#1B3A6B;--on:#fff;--soft:#CDE1F2;--line:#6B8CAE}
+[data-theme="dark"]{--bg:#0D1B2A;--card:#1B3A6B;--text:#E8F1FA;--accent:#A8C5E0;--on:#0D1B2A;--soft:#3D5A80;--line:#6B8CAE}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{background:var(--bg);color:var(--text);font:1rem/1.65 Figtree,sans-serif}
+h1,h2,h3,.logo{font-family:"Bricolage Grotesque",sans-serif;line-height:1.15}
+a{color:var(--accent)}
+header{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;padding:1rem 5%;background:var(--card)}
+.logo{font-weight:800;text-decoration:none;margin-right:auto}
+button{font:inherit;cursor:pointer;background:none;border:1px solid var(--accent);color:var(--text);border-radius:6px;padding:.35rem .8rem}
+nav{display:none;order:3;width:100%}
+nav.open{display:grid;gap:.5rem}
+nav a{text-decoration:none;color:var(--text)}
+.hero{background:linear-gradient(135deg,#0D1B2A,#1B3A6B 55%,#3D5A80);color:#E8F1FA;padding:5.5rem 0}
+.wrap,section{max-width:1000px;margin:auto;padding-inline:5%}
+section{padding-block:3.5rem}
+h1{font-size:clamp(2.6rem,9vw,5rem);font-weight:800}
+h2{font-size:2rem;margin-bottom:1.25rem}
+.hero p{margin:1rem 0 1.75rem;max-width:40ch;font-size:1.2rem;color:#CDE1F2}
+.btn{display:inline-block;background:var(--accent);color:var(--on);padding:.65rem 1.2rem;border:2px solid var(--accent);border-radius:6px;text-decoration:none;margin:0 .5rem .5rem 0}
+.hero .btn{background:#A8C5E0;border-color:#A8C5E0;color:#0D1B2A}
+.hero .btn.alt{background:none;color:#E8F1FA}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.skills{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.skills div{border-top:4px solid var(--line);background:var(--soft);padding:1rem}
+article{background:var(--card);border-top:6px solid var(--line);border-radius:12px;padding:1.5rem;display:flex;flex-direction:column;gap:.75rem}
+article button{margin-top:auto;align-self:start}
+.tools{font-size:.9rem;font-weight:600;color:var(--accent)}
+.certs{list-style:none}
+.certs li{padding:.75rem 0;border-bottom:1px solid var(--line)}
+dialog{margin:auto;max-width:min(90%,460px);padding:1.5rem;border:0;border-radius:12px;background:var(--card);color:var(--text)}
+dialog p{margin:1rem 0}
+dialog::backdrop{background:#0D1B2Ab3}
+@media(min-width:800px){#menu{display:none}nav,nav.open{display:flex;gap:1.25rem;order:0;width:auto;margin-right:1rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

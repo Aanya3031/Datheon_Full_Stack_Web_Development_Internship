@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Task Manager | Task Manager &amp; Productivity Tracker</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside>
+  <div class="logo"><span></span>Task Manager</div>
+  <p class="label">Categories</p>
+  <nav id="categories">
+    <button data-category="All" class="active">All tasks</button>
+    <button data-category="Work">Work</button>
+    <button data-category="Personal">Personal</button>
+    <button data-category="Study">Study</button>
+  </nav>
+  <div class="tracker">
+    <p id="stats"></p>
+    <progress id="progress" max="1" value="0" aria-label="Tasks completed"></progress>
+  </div>
+</aside>
+
+<main>
+  <input id="search" type="search" placeholder="Search tasks" aria-label="Search tasks">
+  <h1>My Tasks</h1>
+  <p>Plan your work, track progress and finish on time.</p>
+
+  <div id="filters">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="active">Active</button>
+    <button data-filter="completed">Completed</button>
+  </div>
+
+  <form id="form">
+    <input id="title" placeholder="What needs doing?" aria-label="Task" maxlength="120" required>
+    <select id="category" aria-label="Category"><option>Work</option><option>Personal</option><option>Study</option></select>
+    <input id="due" type="date" aria-label="Due date">
+    <select id="status" aria-label="Status"><option value="todo">To Do</option><option value="progress">In Progress</option><option value="done">Done</option></select>
+    <button id="save" class="primary">Add task</button>
+    <button id="cancel" type="button" hidden>Cancel</button>
+  </form>
+
+  <div id="board"></div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

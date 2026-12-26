@@ -1,0 +1,33 @@
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+body{background:#f4f6f5;color:#14231d;font:1rem/1.5 system-ui,sans-serif}
+button,input{font:inherit;color:inherit;padding:.5rem .9rem;border:1px solid #9db5aa;border-radius:8px;background:#fff}
+button{cursor:pointer}
+button:disabled{opacity:.5;cursor:not-allowed}
+.primary,#filters .active{background:#14523a;color:#fff}
+header{position:sticky;top:0;z-index:1;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;padding:1rem 4%;background:#fff}
+.logo{font-size:1.5rem;color:#14523a}
+#search{flex:1 1 180px}
+#count{background:#ffb703;border-radius:99px;padding:0 .5rem;font-weight:700}
+main{max-width:1200px;margin:auto;padding:1.5rem 4%}
+#filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem}
+.card{display:flex;flex-direction:column;gap:.5rem;background:#fff;padding:1rem;border-radius:14px}
+.card img{width:100%;height:180px;object-fit:contain}
+.card h3{font-size:.95rem}
+.badge{align-self:start;background:#ffe8ad;border-radius:6px;padding:0 .5rem;font-size:.75rem;font-weight:700;text-transform:capitalize}
+.card .primary{margin-top:auto}
+.price{font-size:1.25rem;font-weight:700}
+#overlay{position:fixed;inset:0;background:#0007;z-index:2}
+#drawer{position:fixed;top:0;right:0;bottom:0;width:min(400px,100%);z-index:3;display:flex;flex-direction:column;gap:1rem;padding:1.25rem;background:#fff;transform:translateX(100%);transition:transform .3s}
+#drawer.open{transform:none}
+#items{flex:1;overflow-y:auto;list-style:none}
+#items li{display:grid;grid-template-columns:56px 1fr;gap:.75rem;padding:.75rem 0;border-bottom:1px solid #dde7e2;font-size:.9rem}
+#items img{width:56px;height:56px;object-fit:contain}
+#items button{padding:.1rem .6rem}
+.row{display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+.qty{display:flex;align-items:center;gap:.5rem}
+.total{font-weight:700;font-size:1.15rem}
+dialog{margin:auto;width:min(420px,92%);border:0;border-radius:14px;padding:1.5rem;color:inherit}
+dialog::backdrop{background:#0008}
+#order,#confirm{display:grid;gap:.75rem}
